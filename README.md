@@ -49,7 +49,7 @@ Show the batteries **written on the taskbar** next to the tray, in three styles,
 
 Or keep classic **tray icons**: one per device category or one per device, in four styles that stay readable at 16 px, with 22 symbols to choose from.
 
-<p align="center"><img src="docs/images/tray-icons.png" alt="The four tray icon styles at 16, 24 and 32 px, on dark and light taskbars"></p>
+<p align="center"><img src="docs/images/tray-icons.png" alt="The four tray icon styles in the tray: bar, vertical bar, colored and number"></p>
 
 ### Settings you can see
 
